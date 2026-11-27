@@ -123,3 +123,6 @@ volumes:
 6. containerek futtatasa
     - container tools ikonra kattintva az adott container helyi menujeben "Attach Shell" gombra kattintva egy uj terminal nyilik, ahol az adott containerben lehet parancsot kiadni
 7. verziokezeles
+    - git add .
+    - git commit -m "message"
+    - git push
